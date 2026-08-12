@@ -7,7 +7,7 @@
 </head>
 <body>
     
-    <h1>Site da Escola</h1>
+    <h1>Feliz Natal - Escola 2026</h1>
 
 </body>
 </html>
